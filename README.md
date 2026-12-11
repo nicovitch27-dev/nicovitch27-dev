@@ -7,10 +7,10 @@ Je développe **[Anim' en poche](https://animenpoche.fr)**, un site gratuit pour
 
 #### Dernières fiches de jeux
 
-<!-- BLOG-POST-LIST:START -->- [Codage - décodage : jeux d'approche](https://animenpoche.fr/jeux/jeux-d-approche/codage-decodage)
+<!-- BLOG-POST-LIST:START -->- [L'objet manquant : jeux calmes](https://animenpoche.fr/jeux/jeux-calmes/l-objet-manquant)
+- [Le chamboule-pièces (Penny Pitch) : jeux d'adresse](https://animenpoche.fr/jeux/jeux-d-adresse/le-chamboule-pieces-penny-pitch)
+- [Formules secrètes : grands jeux](https://animenpoche.fr/jeux/grands-jeux/formules-secretes)
+- [Codage - décodage : jeux d'approche](https://animenpoche.fr/jeux/jeux-d-approche/codage-decodage)
 - [Les couleurs de Holi : jeux de poursuite](https://animenpoche.fr/jeux/jeux-de-poursuite/les-couleurs-de-holi)
 - [Le paquet caché : jeux de nature](https://animenpoche.fr/jeux/jeux-de-nature/le-paquet-cache)
-- [Les rennes égarés : jeux d'observation](https://animenpoche.fr/jeux/jeux-d-observation/les-rennes-egares)
-- [Qui a le ballon ? : jeux calmes](https://animenpoche.fr/jeux/jeux-calmes/qui-a-le-ballon)
-- [Garder le contact : jeux de confiance](https://animenpoche.fr/jeux/jeux-de-confiance/garder-le-contact)
 <!-- BLOG-POST-LIST:END -->
