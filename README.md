@@ -7,10 +7,10 @@ Je développe **[Anim' en poche](https://animenpoche.fr)**, un site gratuit pour
 
 #### Dernières fiches de jeux
 
-<!-- BLOG-POST-LIST:START -->- [L'objet manquant : jeux calmes](https://animenpoche.fr/jeux/jeux-calmes/l-objet-manquant)
+<!-- BLOG-POST-LIST:START -->- [Trois espèces : jeux de langage](https://animenpoche.fr/jeux/jeux-de-langage/trois-especes)
+- [Le filet du pêcheur : jeux coopératifs](https://animenpoche.fr/jeux/jeux-cooperatifs/le-filet-du-pecheur)
+- [L'objet manquant : jeux calmes](https://animenpoche.fr/jeux/jeux-calmes/l-objet-manquant)
 - [Le chamboule-pièces (Penny Pitch) : jeux d'adresse](https://animenpoche.fr/jeux/jeux-d-adresse/le-chamboule-pieces-penny-pitch)
 - [Formules secrètes : grands jeux](https://animenpoche.fr/jeux/grands-jeux/formules-secretes)
 - [Codage - décodage : jeux d'approche](https://animenpoche.fr/jeux/jeux-d-approche/codage-decodage)
-- [Les couleurs de Holi : jeux de poursuite](https://animenpoche.fr/jeux/jeux-de-poursuite/les-couleurs-de-holi)
-- [Le paquet caché : jeux de nature](https://animenpoche.fr/jeux/jeux-de-nature/le-paquet-cache)
 <!-- BLOG-POST-LIST:END -->
