@@ -7,10 +7,10 @@ Je développe **[Anim' en poche](https://animenpoche.fr)**, un site gratuit pour
 
 #### Dernières fiches de jeux
 
-<!-- BLOG-POST-LIST:START -->- [Trois espèces : jeux de langage](https://animenpoche.fr/jeux/jeux-de-langage/trois-especes)
+<!-- BLOG-POST-LIST:START -->- [Chat ombre : jeux dynamiques](https://animenpoche.fr/jeux/jeux-dynamiques/chat-ombre)
+- [La météo du corps : jeux d'expression](https://animenpoche.fr/jeux/jeux-d-expression/la-meteo-du-corps)
+- [Ziggy, Ziggy : jeux de ballon](https://animenpoche.fr/jeux/jeux-de-ballon/ziggy-ziggy)
+- [Trois espèces : jeux de langage](https://animenpoche.fr/jeux/jeux-de-langage/trois-especes)
 - [Le filet du pêcheur : jeux coopératifs](https://animenpoche.fr/jeux/jeux-cooperatifs/le-filet-du-pecheur)
 - [L'objet manquant : jeux calmes](https://animenpoche.fr/jeux/jeux-calmes/l-objet-manquant)
-- [Les Pieds Transporteurs : jeux de relais](https://animenpoche.fr/jeux/jeux-de-relais/les-pieds-transporteurs)
-- [Le chamboule-pièces (Penny Pitch) : jeux d'adresse](https://animenpoche.fr/jeux/jeux-d-adresse/le-chamboule-pieces-penny-pitch)
-- [Formules secrètes : grands jeux](https://animenpoche.fr/jeux/grands-jeux/formules-secretes)
 <!-- BLOG-POST-LIST:END -->
