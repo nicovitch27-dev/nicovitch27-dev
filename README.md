@@ -7,10 +7,10 @@ Je développe **[Anim' en poche](https://animenpoche.fr)**, un site gratuit pour
 
 #### Dernières fiches de jeux
 
-<!-- BLOG-POST-LIST:START -->- [Un ou plusieurs crocodiles dans le lac : jeux coopératifs](https://animenpoche.fr/jeux/jeux-cooperatifs/un-ou-plusieurs-crocodiles-dans-le-lac)
+<!-- BLOG-POST-LIST:START -->- [Le cercle (vitesse de réaction) : jeux de relais](https://animenpoche.fr/jeux/jeux-de-relais/le-cercle-vitesse-de-reaction)
+- [Le président : jeux de cartes](https://animenpoche.fr/jeux/jeux-de-cartes/le-president)
+- [Bâton roule : jeux de mémoire](https://animenpoche.fr/jeux/jeux-de-memoire/baton-roule)
+- [Un ou plusieurs crocodiles dans le lac : jeux coopératifs](https://animenpoche.fr/jeux/jeux-cooperatifs/un-ou-plusieurs-crocodiles-dans-le-lac)
 - [Ciel-Terre-Mer : jeux dynamiques](https://animenpoche.fr/jeux/jeux-dynamiques/ciel-terre-mer)
 - [Kabaddi : jeux du monde](https://animenpoche.fr/jeux/jeux-du-monde/kabaddi)
-- [Scavenger hunt : grands jeux](https://animenpoche.fr/jeux/grands-jeux/scavenger-hunt)
-- [Le carré à quatre : jeux de ballon](https://animenpoche.fr/jeux/jeux-de-ballon/le-carre-a-quatre)
-- [L'équilibre du flamant : jeux calmes](https://animenpoche.fr/jeux/jeux-calmes/l-equilibre-du-flamant)
 <!-- BLOG-POST-LIST:END -->
