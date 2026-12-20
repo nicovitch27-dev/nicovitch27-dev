@@ -7,10 +7,10 @@ Je développe **[Anim' en poche](https://animenpoche.fr)**, un site gratuit pour
 
 #### Dernières fiches de jeux
 
-<!-- BLOG-POST-LIST:START -->- [Le gardien de la tour : jeux d'adresse](https://animenpoche.fr/jeux/jeux-d-adresse/le-gardien-de-la-tour)
+<!-- BLOG-POST-LIST:START -->- [Le tir tactique : jeux d'adresse](https://animenpoche.fr/jeux/jeux-d-adresse/le-tir-tactique)
+- [Question rapide : jeux de connaissance](https://animenpoche.fr/jeux/jeux-de-connaissance/question-rapide)
+- [Le secret de la colo : grands jeux](https://animenpoche.fr/jeux/grands-jeux/le-secret-de-la-colo)
+- [Le gardien de la tour : jeux d'adresse](https://animenpoche.fr/jeux/jeux-d-adresse/le-gardien-de-la-tour)
 - [Les jumeaux de l'amitié : jeux coopératifs](https://animenpoche.fr/jeux/jeux-cooperatifs/les-jumeaux-de-l-amitie)
 - [À la chasse (longue paume) : jeux de ballon](https://animenpoche.fr/jeux/jeux-de-ballon/a-la-chasse-longue-paume)
-- [Le kick-ball : jeux de ballon](https://animenpoche.fr/jeux/jeux-de-ballon/le-kick-ball)
-- [Le livreur de journaux : jeux d'attention](https://animenpoche.fr/jeux/jeux-d-attention/le-livreur-de-journaux)
-- [La fureur des titres ! : jeux d'expression](https://animenpoche.fr/jeux/jeux-d-expression/la-fureur-des-titres)
 <!-- BLOG-POST-LIST:END -->
