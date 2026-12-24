@@ -7,10 +7,10 @@ Je développe **[Anim' en poche](https://animenpoche.fr)**, un site gratuit pour
 
 #### Dernières fiches de jeux
 
-<!-- BLOG-POST-LIST:START -->- [Je n'irai pas chez toi : jeux de lutte](https://animenpoche.fr/jeux/jeux-de-lutte/je-n-irai-pas-chez-toi)
+<!-- BLOG-POST-LIST:START -->- [Attrape le gobelet : jeux d'attention](https://animenpoche.fr/jeux/jeux-d-attention/attrape-le-gobelet)
+- [Relais tunnel : jeux de relais](https://animenpoche.fr/jeux/jeux-de-relais/relais-tunnel)
+- [L'histoire qui fait frissonner : jeux de langage](https://animenpoche.fr/jeux/jeux-de-langage/l-histoire-qui-fait-frissonner)
+- [Je n'irai pas chez toi : jeux de lutte](https://animenpoche.fr/jeux/jeux-de-lutte/je-n-irai-pas-chez-toi)
 - [Assassin : jeux calmes](https://animenpoche.fr/jeux/jeux-calmes/assassin)
 - [L'averse des consignes : jeux dynamiques](https://animenpoche.fr/jeux/jeux-dynamiques/l-averse-des-consignes)
-- [Le lanceur nageur : jeux de ballon](https://animenpoche.fr/jeux/jeux-de-ballon/le-lanceur-nageur)
-- [De main à main : jeux d'adresse](https://animenpoche.fr/jeux/jeux-d-adresse/de-main-a-main)
-- [Sepa (volant aux pieds) : jeux du monde](https://animenpoche.fr/jeux/jeux-du-monde/sepa-volant-aux-pieds)
 <!-- BLOG-POST-LIST:END -->
