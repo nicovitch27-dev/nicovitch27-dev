@@ -7,10 +7,10 @@ Je développe **[Anim' en poche](https://animenpoche.fr)**, un site gratuit pour
 
 #### Dernières fiches de jeux
 
-<!-- BLOG-POST-LIST:START -->- [Attrape le gobelet : jeux d'attention](https://animenpoche.fr/jeux/jeux-d-attention/attrape-le-gobelet)
+<!-- BLOG-POST-LIST:START -->- [La pêche fructueuse : jeux d'adresse](https://animenpoche.fr/jeux/jeux-d-adresse/la-peche-fructueuse)
+- [La danse des îles : jeux d'expression](https://animenpoche.fr/jeux/jeux-d-expression/la-danse-des-iles)
+- [Che-min-libre : jeux dynamiques](https://animenpoche.fr/jeux/jeux-dynamiques/che-min-libre)
+- [Attrape le gobelet : jeux d'attention](https://animenpoche.fr/jeux/jeux-d-attention/attrape-le-gobelet)
 - [Relais tunnel : jeux de relais](https://animenpoche.fr/jeux/jeux-de-relais/relais-tunnel)
 - [L'histoire qui fait frissonner : jeux de langage](https://animenpoche.fr/jeux/jeux-de-langage/l-histoire-qui-fait-frissonner)
-- [Je n'irai pas chez toi : jeux de lutte](https://animenpoche.fr/jeux/jeux-de-lutte/je-n-irai-pas-chez-toi)
-- [Assassin : jeux calmes](https://animenpoche.fr/jeux/jeux-calmes/assassin)
-- [L'averse des consignes : jeux dynamiques](https://animenpoche.fr/jeux/jeux-dynamiques/l-averse-des-consignes)
 <!-- BLOG-POST-LIST:END -->
