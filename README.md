@@ -7,10 +7,10 @@ Je développe **[Anim' en poche](https://animenpoche.fr)**, un site gratuit pour
 
 #### Dernières fiches de jeux
 
-<!-- BLOG-POST-LIST:START -->- [La bataille des continents : jeux de ballon](https://animenpoche.fr/jeux/jeux-de-ballon/la-bataille-des-continents)
+<!-- BLOG-POST-LIST:START -->- [Le train des passagers : jeux coopératifs](https://animenpoche.fr/jeux/jeux-cooperatifs/le-train-des-passagers)
+- [Les deux camps (Tir au bras) : jeux de contact](https://animenpoche.fr/jeux/jeux-de-contact/les-deux-camps-tir-au-bras)
+- [L'histoire à trois mots : jeux de langage](https://animenpoche.fr/jeux/jeux-de-langage/l-histoire-a-trois-mots)
+- [La bataille des continents : jeux de ballon](https://animenpoche.fr/jeux/jeux-de-ballon/la-bataille-des-continents)
 - [Les bâtonnets à cloche-pied : jeux d'adresse](https://animenpoche.fr/jeux/jeux-d-adresse/les-batonnets-a-cloche-pied)
 - [Aller contourner l'obstacle : jeux de relais](https://animenpoche.fr/jeux/jeux-de-relais/aller-contourner-l-obstacle)
-- [Balle au toit : jeux de ballon](https://animenpoche.fr/jeux/jeux-de-ballon/balle-au-toit)
-- [Renards Et Corbeau : jeux de poursuite](https://animenpoche.fr/jeux/jeux-de-poursuite/renards-et-corbeau)
-- [Le jeu de l'hyène : jeux du monde](https://animenpoche.fr/jeux/jeux-du-monde/le-jeu-de-l-hyene)
 <!-- BLOG-POST-LIST:END -->
