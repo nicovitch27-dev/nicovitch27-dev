@@ -7,10 +7,10 @@ Je développe **[Anim' en poche](https://animenpoche.fr)**, un site gratuit pour
 
 #### Dernières fiches de jeux
 
-<!-- BLOG-POST-LIST:START -->- [Le train des passagers : jeux coopératifs](https://animenpoche.fr/jeux/jeux-cooperatifs/le-train-des-passagers)
+<!-- BLOG-POST-LIST:START -->- [L'alphabet du parachute : jeux coopératifs](https://animenpoche.fr/jeux/jeux-cooperatifs/l-alphabet-du-parachute)
+- [Rapporter dans la caisse : jeux dynamiques](https://animenpoche.fr/jeux/jeux-dynamiques/rapporter-dans-la-caisse)
+- [Improvisons une histoire : jeux d'expression](https://animenpoche.fr/jeux/jeux-d-expression/improvisons-une-histoire)
+- [Le train des passagers : jeux coopératifs](https://animenpoche.fr/jeux/jeux-cooperatifs/le-train-des-passagers)
 - [Les deux camps (Tir au bras) : jeux de contact](https://animenpoche.fr/jeux/jeux-de-contact/les-deux-camps-tir-au-bras)
 - [L'histoire à trois mots : jeux de langage](https://animenpoche.fr/jeux/jeux-de-langage/l-histoire-a-trois-mots)
-- [La bataille des continents : jeux de ballon](https://animenpoche.fr/jeux/jeux-de-ballon/la-bataille-des-continents)
-- [Les bâtonnets à cloche-pied : jeux d'adresse](https://animenpoche.fr/jeux/jeux-d-adresse/les-batonnets-a-cloche-pied)
-- [Aller contourner l'obstacle : jeux de relais](https://animenpoche.fr/jeux/jeux-de-relais/aller-contourner-l-obstacle)
 <!-- BLOG-POST-LIST:END -->
